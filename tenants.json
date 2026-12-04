@@ -1,0 +1,6 @@
+{
+  "tenants": [
+    {"code": "SHAHEERA", "name": "الشهيرة", "url": "https://allamam-it-gt-alamara.odoo.com", "db": "allamam-it-gt-alamara-main-41539841"},
+    {"code": "BAYAN", "name": "بيان العراق", "url": "https://bashar88-aa-bayaniq.odoo.com", "db": "bashar88-aa-bayaniq-main-37922322"}
+  ]
+}
