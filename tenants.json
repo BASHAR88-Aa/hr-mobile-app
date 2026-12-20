@@ -1,6 +1,7 @@
 {
   "tenants": [
     {"code": "SHAHEERA", "name": "الشهيرة", "url": "https://allamam-it-gt-al-shaheera-for-perfumes.odoo.com", "db": "allamam-it-gt-al-shaheera-for-perfumes-main-44274872"},
-    {"code": "BAYAN", "name": "بيان العراق", "url": "https://bashar88-aa-bayaniq.odoo.com", "db": "bashar88-aa-bayaniq-main-37922322"}
+    {"code": "BAYAN", "name": "بيان العراق", "url": "https://bashar88-aa-bayaniq.odoo.com", "db": "bashar88-aa-bayaniq-main-37922322"},
+    {"code": "SAMA", "name": "سما مول", "url": "https://www.sama-mall.com", "db": "samamall7575-samamall-main-31622499"}
   ]
 }
